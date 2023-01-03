@@ -1,4 +1,4 @@
-There is my wiki about the script.
+There is my infomation about the script.
 ```
 Custom.py {
 	Main {
