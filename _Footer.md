@@ -1,14 +1,17 @@
 ### Here is an example...
 ```
-from custom import CTT # Load "CTT" class
+from custom import CTT, Y # Load "CTT" class (You also can load X, Y... from custom.py)
 from tkinter.ttk import Entry
 
 example = CTT()
 example.title("CTT example")
-# example.geometry(...)
+example.geometry(980, 560)
 # example.iconbitmap(...)
-entry = Entry(example.titlebar) # Set master "CTT"'s <titlebar>
+entry = Entry(example.titlebar, width = 30) # Set master "CTT"'s <titlebar>
 #entry.pack(...)
-entry(pady = 1, padx = 1, fill = X)
+entry.pack(pady = 2, padx = 2, fill = Y)
 example.mainloop()
+
 ```
+#### View:
+![image](https://user-images.githubusercontent.com/71159641/210322483-febe0774-93af-4d41-9514-2dd1ba082c93.png)
