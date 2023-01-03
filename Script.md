@@ -12,7 +12,7 @@ Custom.py {
 		functions {
 			disabledo(self)
 				< For disable button get event's command >
-			_(...)_
+			(...)
 			useicon(self, flag)
 				< Show icon >
 				flag : bool
@@ -51,7 +51,7 @@ Custom.py {
 				event : anything
 			minsize(self)
 				< Minsize window >
-			...
+			(...)
 			Rebuild {
 				title(self, text)
 				iconbitmap(self, photo)
