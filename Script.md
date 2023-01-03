@@ -2,24 +2,17 @@ There is my wiki about the script.
 ```
 Custom.py {
 	Main {
-		Tk
-	}
-	Other {
-		ACCENTPOLICY
-		INDOWCOMPOSITIONATTRIBDATA
-		HEXtoRGBAint
-		blur
-		theme
-		isDark
+		CTT
 	}
 	About {
-		class Tk(tkinter.Tk)
-		< Rebuild Tk Window >
+		class CTT(tkinter.Tk)
+		< Rebuild Tk Window rename "CTT" >
 		Args:
 			tkinter.Tk : class
 		functions {
 			disabledo(self)
 				< For disable button get event's command >
+			_(...)_
 			useicon(self, flag)
 				< Show icon >
 				flag : bool
@@ -64,24 +57,6 @@ Custom.py {
 				iconbitmap(self, photo)
 				geometry(self, size)
 			}
-		cut from windowblur
-		class ACCENTPOLICY(ctypes.Structure)
-		class INDOWCOMPOSITIONATTRIBDATA(ctypes.Structure)
-		HEXtoRGBAint(HEX)
-			HEX : string
-		blur(hwnd, hexColor = False, Acrylic = False, Dark = False, AccentState = 3)
-			hwnd : int
-			hexColor : bool
-			Acrylic : bool
-			Dark : bool
-			AccentState : int
-		cut from darkdetect
-		theme
-			< Get current theme >
-			nothing require
-		isDark
-			< Check if theme is dark >
-			nothing require
 		}
 	}
 }
