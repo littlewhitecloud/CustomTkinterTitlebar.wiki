@@ -1,5 +1,6 @@
 There is my infomation about the script.
-```
+```cpp
+/*
 Custom.py {
 	Main {
 		CTT
@@ -60,4 +61,5 @@ Custom.py {
 		}
 	}
 }
+*/
 ```
