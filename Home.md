@@ -1,6 +1,7 @@
 # Welcome to the CustomTkinterTitlebar wiki!
 ### About CustomTkinterTitlebar
-```
+```cpp
+/*
 Information {
 	< A project can help you have custom tkinter titlebar easily >
 	Contributors {
@@ -18,6 +19,7 @@ Information {
 		https://www.bilibili.com/read/cv20558473
 	}
 }
+*/
 ```
 ### Require
 
