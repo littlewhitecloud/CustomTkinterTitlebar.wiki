@@ -1,5 +1,5 @@
 ### Here is an example...
-```
+```python
 from custom import CTT, Y # Load "CTT" class (You also can load X, Y... from custom.py)
 from tkinter.ttk import Entry
 
