@@ -15,4 +15,5 @@ else: set_theme("light")
 example.mainloop()
 ```
 #### View:
-![image](https://user-images.githubusercontent.com/71159641/210322483-febe0774-93af-4d41-9514-2dd1ba082c93.png)
+![image](https://user-images.githubusercontent.com/71159641/212782066-165eb76a-0d7b-468a-9711-64205d2d912c.png)
+![image](https://user-images.githubusercontent.com/71159641/212782071-e9f27753-ed57-4902-893f-058bc3e40d2b.png)
