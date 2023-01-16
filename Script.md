@@ -43,7 +43,7 @@ def applywindow(window):
 #### CTT
 ##### A class for custom titlebar window
 ### Including in CTT
-#### __init__
+### init
 ##### Class initialiser
 Require : theme : str ("followsystem", "light", "dark")
 ```
@@ -54,7 +54,8 @@ Usage:
 example = CTT(theme = "dark")
 exmaple.mainloop()
 ```
-#### title
+
+### title
 ##### Rebuild tkinter's title
 Require : text : str (any)
 ```python
@@ -67,4 +68,20 @@ Usage:
 ```
 # target
 target.title("Test")
+```
+
+### title_grey
+#### ...
+```python
+def title_grey(self):
+	""" ... """
+	self._titletext["foreground"] = "grey"
+```
+
+### title_back
+#### ...
+```python
+def title_back(self):
+	""" ... """
+	self._titletext["foreground"] = "white"
 ```
