@@ -1,19 +1,13 @@
 # Welcome to the CustomTkinterTitlebar wiki!
 ### About CustomTkinterTitlebar
-```cpp
-/*
-Information {
-	< A project can help you have custom tkinter titlebar easily >
-	Contributors {
-		Author : littlewhitecloud
-		Contributor : sadjok
-	}
-	Information {
-		https://www.github.com/littlewhitecloud/CustomTkinterTitlebar/README.md
-		https://www.bilibili.com/read/cv20558473
-	}
-}
-*/
+### _< A project can help you have custom tkinter titlebar easily >_
+#### Contributors
+> - Author : littlewhitecloud
+> - Contributor : sadjok
+#### Information
+#### https://www.github.com/littlewhitecloud/CustomTkinterTitlebar/README.md
+#### https://www.bilibili.com/read/cv20558473
+
 ```
 ### Require
 
@@ -31,4 +25,4 @@ pip install darkdetect --user
 pip install BlurWindow --user
 ```
 
-#### You can visit the script to see the doc of the functions you can call & it tells you require & usage
+### You can visit the script to see the doc of the functions you can call & it tells you require & usage
