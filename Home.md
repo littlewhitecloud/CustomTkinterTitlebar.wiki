@@ -10,14 +10,13 @@
 
 ```
 ### Require
-
 > - _Windows 10_
 > - _Python >= 3.8.0_
 > - _Tcl/Tk >= 8.6.0_
 > - _Pillow >= 9.4.0_
 > - _Darkdetect >= 0.8.0_
 > - _BlurWindow >= 1.2.1_
-
+```
 ```
 python -m pip install --upgrade pip
 pip install pillow --user
