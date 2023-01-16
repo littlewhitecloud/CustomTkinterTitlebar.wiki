@@ -178,3 +178,75 @@ Usage:
 ```python
 CTT.usemaxmin(False, False, True, False)
 ```
+
+### geometry
+#### Change the self.w and self.h forcely
+Require: w : int, h : int
+```python
+def geometry(self, w, h):
+	""" Change the self.w and self.h forcely """
+	self.w, self.h = w, h
+	self.sg("%sx%s" % (self.w, self.h))
+```
+Usage:
+```python
+CTT.geometry("114x514")
+```
+
+### sg
+#### Rebuild tkinter's geometry
+Require size : str ("%dx%d+%d+%d", int, int, int, int)
+```python
+def sg(self, size):
+	""" Rebuild tkinter's geometry """
+	if self.w and self.h:
+		pass
+	else:
+		self.w, self.h = size.split('x')[0], size.split('x')[1]
+	self.wm_geometry(size)
+```
+Usage:
+```
+CTT.sg("11x45+1+4")
+```
+
+### settheme
+#### Set the window's theme
+Require : theme : str ("dark", "light")
+```python
+def settheme(self, theme):
+	""" Set the window's theme """
+	if theme == "dark":
+		self.theme = "dark"
+		self.bg = self.colors["dark"]
+		self.nf = self.colors["dark_nf"]
+		self.fg = "light"
+		self["background"] = self.colors["dark_bg"]
+	else:
+		self.theme = "light"
+		self.bg = self.colors["light"]
+		self.nf = self.colors["light_nf"]
+		self.fg = "dark"
+```
+Usage:
+```
+CTT.settheme("dark")
+```
+
+### addblur
+#### Add blur / acrylic effect to window
+Require : acrylic : bool (True, False), dark : bool (True, False) [Can use isDark() / isLight() as a arg]
+```python
+	def addblur(self, acrylic = True, dark = isDark()):
+		""" Add blur / acrylic effect to window """
+		if dark:
+			self.focus_force()
+			hwnd = windll.user32.GetForegroundWindow()
+			blur(hwnd = hwnd, hexColor = '#91203801',Dark = dark, Acrylic = acrylic)
+```
+Usage:
+```
+CTT.adddblur(False, isLight())
+```
+
+# End of the doc
