@@ -65,7 +65,7 @@ def title(self, text):
 	self.wm_title(text)	
 ```
 Usage:
-```
+```python
 CTT.title("Test")
 ```
 
@@ -79,7 +79,7 @@ def usetitle(self, flag = True):
 		self._titletext.pack_forget()	
 ```
 Usage:
-```
+```python
 CTT.usetitle(False)
 ```
 
@@ -206,7 +206,7 @@ def sg(self, size):
 	self.wm_geometry(size)
 ```
 Usage:
-```
+```python
 CTT.sg("11x45+1+4")
 ```
 
@@ -229,7 +229,7 @@ def settheme(self, theme):
 		self.fg = "dark"
 ```
 Usage:
-```
+```python
 CTT.settheme("dark")
 ```
 
@@ -245,8 +245,8 @@ Require : acrylic : bool (True, False), dark : bool (True, False) [Can use isDar
 			blur(hwnd = hwnd, hexColor = '#91203801',Dark = dark, Acrylic = acrylic)
 ```
 Usage:
-```
-CTT.adddblur(False, isLight())
+```python
+CTT.addblur(False, isLight())
 ```
 
 # End of the doc
