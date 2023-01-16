@@ -30,3 +30,5 @@ pip install pillow --user
 pip install darkdetect --user
 pip install BlurWindow --user
 ```
+
+#### You can visit the script to see the doc of the functions you can call & it tells you require & usage
