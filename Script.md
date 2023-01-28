@@ -5,7 +5,7 @@
 > - pillow
 > - darkdetect
 > - blurwindow
-> - mw _*Special dll module load with ctypes.windll*_
+> - plugin.dll *(Extend by C++)*
 ```python
 from tkinter import Tk, Button, Menu, Frame, Label, X, Y, TOP, RIGHT, LEFT, FLAT
 from os import getcwd
