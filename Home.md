@@ -24,4 +24,4 @@ pip install darkdetect --user
 pip install BlurWindow --user
 ```
 
-### You can visit the script to see the doc of the functions you can call & it tells you require & usage
+### You can see the "Script" document to know how to use the functions
