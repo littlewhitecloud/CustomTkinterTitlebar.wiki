@@ -6,25 +6,6 @@
 > - darkdetect
 > - blurwindow
 > - plugin.dll *(Extend by C)*
-```python
-from tkinter import Tk, Button, Menu, Frame, Label, X, Y, TOP, RIGHT, LEFT, FLAT
-from os import getcwd
-from ctypes import windll
-try:
-	from PIL import Image, ImageTk
-	from darkdetect import isDark
-	from BlurWindow.blurWindow import blur
-except:
-	from os import system
-	system(".\build.bat")
-	from PIL import Image, ImageTk
-	from darkdetect import isDark
-	from BlurWindow.blurWindow import blur
-try:
-	mw = windll.LoadLibrary(".\mw64.dll")
-except OSError: # Use 32 bit
-	mw = windll.LoadLibrary(".\mw32.dll")
-```
 
 ### Document
 #### applywindow
