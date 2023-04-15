@@ -8,6 +8,144 @@
 > - plugin.dll *(Extend by C)*
 
 ### Document
+#### Struct
+```python
+CLASSES
+    tkinter.Tk(tkinter.Misc, tkinter.Wm)
+        CTT
+
+    class CTT(tkinter.Tk)
+     |  CTT(theme: str = 'followsystem')
+     |
+     |  A class for custom titlebar window
+     |
+     |  Method resolution order:
+     |      CTT
+     |      tkinter.Tk
+     |      tkinter.Misc
+     |      tkinter.Wm
+     |      builtins.object
+     |
+     |  Methods defined here:
+     |
+     |  __init__(self, theme: str = 'followsystem')
+     |      Class initialiser
+     |
+     |  close(self, event=None)
+     |      Close Window
+     |
+     |  deminsize(self, event)
+     |      Deminsize window
+     |
+     |  disabledo(self)
+     |      For disalbe button get even't command
+     |
+     |  dragging(self, event)
+     |      Start drag window
+     |
+     |  exit_back(self, event=None)
+     |      ...
+     |
+     |  exit_grey(self, event=None)
+     |      ...
+     |
+     |  exit_on_enter(self, event=None)
+     |      ...
+     |
+     |  exit_on_leave(self, event=None)
+     |      Function doc
+     |
+     |  focusin(self, event)
+     |      When focusin
+     |
+     |  focusout(self, event)
+     |      When focusout
+     |
+     |  geometry(self, size)
+     |      Rebuild tkinter's geometry
+     |
+     |  iconbitmap(self, image)
+     |      Rebuild tkinter's iconbitmap
+     |
+     |  iconphoto(self, image)
+     |      Rebuild tkinter's iconphoto
+     |
+     |  max_back(self, event=None)
+     |      ...
+     |
+     |  max_grey(self, event=None)
+     |      ...
+     |
+     |  max_on_enter(self, event=None)
+     |      ...
+     |
+     |  max_on_leave(self, event=None)
+     |      ...
+     |
+     |  maxsize(self, event=None)
+     |      Maxsize Window
+     |
+     |  min_back(self, event=None)
+     |      ...
+     |
+     |  min_grey(self, event=None)
+     |      ...
+     |
+     |  min_on_enter(self, event=None)
+     |      ...
+     |
+     |  min_on_leave(self, event=None)
+     |      ...
+     |
+     |  minsize(self)
+     |      Minsize window
+     |
+     |  moving(self, event)
+     |      Window moving
+     |
+     |  popupmenu(self, event)
+     |      Popup menu
+     |
+     |  resize(self)
+     |      Resize window
+     |
+     |  settheme(self, theme)
+     |      Set the window's theme
+     |
+     |  setup(self)
+     |      Window Setup
+     |
+     |  sg(self, w, h)
+     |      Change the self.w and self.h forcely
+     |
+     |  title(self, text)
+     |      Rebuild tkinter's title
+     |
+     |  title_back(self)
+     |      ...
+     |
+     |  title_grey(self)
+     |      ...
+     |
+     |  titlebarconfig(self, color={'color': None, 'color_nf': None}, height=30)
+     |      Config for titlebar
+     |
+     |  titlenameconfig(self, pack='left', font=None)
+     |      Config the titlename
+     |
+     |  useblur(self, acrylic=True, dark=True)
+     |      Add blur / acrylic effect to window
+     |
+     |  useicon(self, flag=True)
+     |      Show / forget icon
+     |
+     |  usemaxmin(self, minsize=True, maxsize=True, minshow=True, maxshow=True)
+     |      Show / Disable min / max button
+     |
+     |  usetitle(self, flag=True)
+     |      Show / forget titlename
+```
+
 #### applywindow
 ##### Apply effect on the target window
 Require : window
